@@ -1,0 +1,40 @@
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editor metadata and backups
+.idea/
+.vscode/c_cpp_properties.json
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
+*.swp
+*.swo
+*~
+
+# Python bytecode, local environments, and tool caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local relay state
+.garage/
+
+# Local firmware builds
+.pio/
+/build/
+*.uf2
+/nicenano-rx-2407-dfu.zip
+
+# Raw serial and bench logs stay local
+*.log
+
+# Raw per-trial captures stay local; session summaries are tracked.
+captures/**/*.jsonl
+captures/**/*.log
+!captures/*/manifest.jsonl

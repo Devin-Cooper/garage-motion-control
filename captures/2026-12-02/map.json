@@ -1,0 +1,3383 @@
+{
+ "all-buttons on 300 unknown": {
+  "trials": 5,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 176,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "0A",
+   "0B",
+   "0C",
+   "0D",
+   "0E"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "92 ??",
+   "17 ??",
+   "CA ??",
+   "7E ??",
+   "C2 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 0A CF 71 92 ??",
+   "80 03 80 03 06 30 EB AA 0B D0 71 17 ??",
+   "80 03 80 03 06 30 EB AA 0C D1 71 CA ??",
+   "80 03 80 03 06 30 EB AA 0D D2 71 7E ??",
+   "80 03 80 03 06 30 EB AA 0E D3 71 C2 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/001-on-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/002-on-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/003-on-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/004-on-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/005-on-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons on 2000 unknown": {
+  "trials": 3,
+  "frames_min": 168,
+  "frames_max": 170,
+  "onset_ms": 1365,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AC"
+  ],
+  "counters": [
+   "0F",
+   "10",
+   "11"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "3C ??",
+   "B6 ??",
+   "A2 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AC 0F D6 71 3C ??",
+   "80 03 80 03 06 30 EB AC 10 D7 71 B6 ??",
+   "80 03 80 03 06 30 EB AC 11 D8 71 A2 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/006-on-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/007-on-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/008-on-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons off 300 unknown": {
+  "trials": 5,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 132,
+  "end_after_release_ms": 48,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "E7 ??",
+   "E3 ??",
+   "8E ??",
+   "8A ??",
+   "E6 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 12 D8 71 E7 ??",
+   "80 03 80 03 06 30 EB AB 13 D9 71 E3 ??",
+   "80 03 80 03 06 30 EB AB 14 DA 71 8E ??",
+   "80 03 80 03 06 30 EB AB 15 DB 71 8A ??",
+   "80 03 80 03 06 30 EB AB 16 DC 71 E6 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/009-off-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/010-off-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/011-off-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/012-off-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/013-off-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons off 2000 unknown": {
+  "trials": 3,
+  "frames_min": 472,
+  "frames_max": 474,
+  "onset_ms": 134,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "17",
+   "18",
+   "19"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "E2 ??",
+   "4D ??",
+   "49 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 17 DD 71 E2 ??",
+   "80 03 80 03 06 30 EB AB 18 DE 71 4D ??",
+   "80 03 80 03 06 30 EB AB 19 DF 71 49 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/014-off-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/015-off-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/016-off-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons confirm 300 unknown": {
+  "trials": 5,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 383,
+  "end_after_release_ms": 176,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "95"
+  ],
+  "counters": [
+   "1A",
+   "1B",
+   "1C",
+   "1D",
+   "1E"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "B4 ??",
+   "B0 ??",
+   "BD ??",
+   "B9 ??",
+   "B5 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 95 1A CA 71 B4 ??",
+   "80 03 80 03 06 30 EB 95 1B CB 71 B0 ??",
+   "80 03 80 03 06 30 EB 95 1C CC 71 BD ??",
+   "80 03 80 03 06 30 EB 95 1D CD 71 B9 ??",
+   "80 03 80 03 06 30 EB 95 1E CE 71 B5 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/017-confirm-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/018-confirm-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/019-confirm-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/020-confirm-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/021-confirm-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons confirm 2000 unknown": {
+  "trials": 3,
+  "frames_min": 162,
+  "frames_max": 169,
+  "onset_ms": 1392,
+  "end_after_release_ms": 47,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "B5"
+  ],
+  "counters": [
+   "1F",
+   "20",
+   "21"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "D1 ??",
+   "E1 ??",
+   "E5 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB B5 1F EF 71 D1 ??",
+   "80 03 80 03 06 30 EB B5 20 F0 71 E1 ??",
+   "80 03 80 03 06 30 EB B5 21 F1 71 E5 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/022-confirm-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/023-confirm-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/024-confirm-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons brightness_up 300 unknown": {
+  "trials": 5,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 131,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A6"
+  ],
+  "counters": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "CC ??",
+   "18 ??",
+   "C5 ??",
+   "71 ??",
+   "CD ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A6 22 E3 71 CC ??",
+   "80 03 80 03 06 30 EB A6 23 E4 71 18 ??",
+   "80 03 80 03 06 30 EB A6 24 E5 71 C5 ??",
+   "80 03 80 03 06 30 EB A6 25 E6 71 71 ??",
+   "80 03 80 03 06 30 EB A6 26 E7 71 CD ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/025-brightness_up-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/026-brightness_up-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/027-brightness_up-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/028-brightness_up-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/029-brightness_up-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons brightness_up 2000 unknown": {
+  "trials": 3,
+  "frames_min": 474,
+  "frames_max": 474,
+  "onset_ms": 129,
+  "end_after_release_ms": 48,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A6"
+  ],
+  "counters": [
+   "27",
+   "28",
+   "29"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "D9 ??",
+   "C6 ??",
+   "72 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A6 27 E8 71 D9 ??",
+   "80 03 80 03 06 30 EB A6 28 E9 71 C6 ??",
+   "80 03 80 03 06 30 EB A6 29 EA 71 72 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/030-brightness_up-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/031-brightness_up-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/032-brightness_up-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons brightness_down 300 unknown": {
+  "trials": 5,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 128,
+  "end_after_release_ms": 47,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A7"
+  ],
+  "counters": [
+   "2A",
+   "2B",
+   "2C",
+   "2D",
+   "2E"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "7D ??",
+   "79 ??",
+   "14 ??",
+   "10 ??",
+   "2D ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A7 2A EC 71 7D ??",
+   "80 03 80 03 06 30 EB A7 2B ED 71 79 ??",
+   "80 03 80 03 06 30 EB A7 2C EE 71 14 ??",
+   "80 03 80 03 06 30 EB A7 2D EF 71 10 ??",
+   "80 03 80 03 06 30 EB A7 2E F0 71 2D ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/033-brightness_down-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/034-brightness_down-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/035-brightness_down-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/036-brightness_down-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/037-brightness_down-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons brightness_down 2000 unknown": {
+  "trials": 3,
+  "frames_min": 473,
+  "frames_max": 475,
+  "onset_ms": 128,
+  "end_after_release_ms": 48,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A7"
+  ],
+  "counters": [
+   "2F",
+   "30",
+   "31"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "29 ??",
+   "13 ??",
+   "17 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A7 2F F1 71 29 ??",
+   "80 03 80 03 06 30 EB A7 30 F2 71 13 ??",
+   "80 03 80 03 06 30 EB A7 31 F3 71 17 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/038-brightness_down-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/039-brightness_down-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/040-brightness_down-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons temp_up 300 unknown": {
+  "trials": 5,
+  "frames_min": 53,
+  "frames_max": 55,
+  "onset_ms": 135,
+  "end_after_release_ms": 48,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A4"
+  ],
+  "counters": [
+   "32",
+   "33",
+   "34",
+   "35",
+   "36"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "0E ??",
+   "BA ??",
+   "67 ??",
+   "B3 ??",
+   "0F ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A4 32 F1 71 0E ??",
+   "80 03 80 03 06 30 EB A4 33 F2 71 BA ??",
+   "80 03 80 03 06 30 EB A4 34 F3 71 67 ??",
+   "80 03 80 03 06 30 EB A4 35 F4 71 B3 ??",
+   "80 03 80 03 06 30 EB A4 36 F5 71 0F ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/041-temp_up-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/042-temp_up-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/043-temp_up-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/044-temp_up-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/045-temp_up-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons temp_up 2000 unknown": {
+  "trials": 3,
+  "frames_min": 473,
+  "frames_max": 473,
+  "onset_ms": 132,
+  "end_after_release_ms": 48,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A4"
+  ],
+  "counters": [
+   "37",
+   "38",
+   "39"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "BB ??",
+   "A4 ??",
+   "B0 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A4 37 F6 71 BB ??",
+   "80 03 80 03 06 30 EB A4 38 F7 71 A4 ??",
+   "80 03 80 03 06 30 EB A4 39 F8 71 B0 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/046-temp_up-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/047-temp_up-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/048-temp_up-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons temp_down 300 unknown": {
+  "trials": 5,
+  "frames_min": 53,
+  "frames_max": 54,
+  "onset_ms": 136,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A3"
+  ],
+  "counters": [
+   "3A",
+   "3B",
+   "3C",
+   "3D",
+   "3E"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "F5 ??",
+   "F1 ??",
+   "9C ??",
+   "98 ??",
+   "F4 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A3 3A F8 71 F5 ??",
+   "80 03 80 03 06 30 EB A3 3B F9 71 F1 ??",
+   "80 03 80 03 06 30 EB A3 3C FA 71 9C ??",
+   "80 03 80 03 06 30 EB A3 3D FB 71 98 ??",
+   "80 03 80 03 06 30 EB A3 3E FC 71 F4 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/049-temp_down-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/050-temp_down-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/051-temp_down-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/052-temp_down-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/053-temp_down-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons temp_down 2000 unknown": {
+  "trials": 3,
+  "frames_min": 472,
+  "frames_max": 473,
+  "onset_ms": 133,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A3"
+  ],
+  "counters": [
+   "3F",
+   "40",
+   "41"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "F0 ??",
+   "87 ??",
+   "83 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB A3 3F FD 71 F0 ??",
+   "80 03 80 03 06 30 EB A3 40 FE 71 87 ??",
+   "80 03 80 03 06 30 EB A3 41 FF 71 83 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/054-temp_down-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/055-temp_down-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/056-temp_down-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons cycle 300 unknown": {
+  "trials": 5,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 132,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "92",
+   "93",
+   "94"
+  ],
+  "counters": [
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "3F ??",
+   "D9 ??",
+   "4D ??",
+   "D3 ??",
+   "DC ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 92 42 EF 71 3F ??",
+   "80 03 80 03 06 30 EB 93 43 F1 71 D9 ??",
+   "80 03 80 03 06 30 EB 94 44 F3 71 4D ??",
+   "80 03 80 03 06 30 EB 92 45 F2 71 D3 ??",
+   "80 03 80 03 06 30 EB 93 46 F4 71 DC ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/057-cycle-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/058-cycle-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/059-cycle-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/060-cycle-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/061-cycle-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons cycle 2000 unknown": {
+  "trials": 3,
+  "frames_min": 472,
+  "frames_max": 474,
+  "onset_ms": 135,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "92",
+   "93",
+   "94"
+  ],
+  "counters": [
+   "47",
+   "48",
+   "49"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "91 ??",
+   "A4 ??",
+   "73 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 94 47 F6 71 91 ??",
+   "80 03 80 03 06 30 EB 92 48 F5 71 A4 ??",
+   "80 03 80 03 06 30 EB 93 49 F7 71 73 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/062-cycle-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/063-cycle-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/064-cycle-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons nightlight 300 unknown": {
+  "trials": 5,
+  "frames_min": 55,
+  "frames_max": 56,
+  "onset_ms": 128,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "90"
+  ],
+  "counters": [
+   "4A",
+   "4B",
+   "4C",
+   "4D",
+   "4E"
+  ],
+  "checksum_ok": 5,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "6A ??",
+   "DE ??",
+   "03 ??",
+   "17 ??",
+   "AB ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 90 4A F5 71 6A ??",
+   "80 03 80 03 06 30 EB 90 4B F6 71 DE ??",
+   "80 03 80 03 06 30 EB 90 4C F7 71 03 ??",
+   "80 03 80 03 06 30 EB 90 4D F8 71 17 ??",
+   "80 03 80 03 06 30 EB 90 4E F9 71 AB ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/065-nightlight-300ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/066-nightlight-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/067-nightlight-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/068-nightlight-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/069-nightlight-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons nightlight 2000 unknown": {
+  "trials": 3,
+  "frames_min": 473,
+  "frames_max": 474,
+  "onset_ms": 131,
+  "end_after_release_ms": 48,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "90"
+  ],
+  "counters": [
+   "4F",
+   "50",
+   "51"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "1F ??",
+   "95 ??",
+   "41 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 90 4F FA 71 1F ??",
+   "80 03 80 03 06 30 EB 90 50 FB 71 95 ??",
+   "80 03 80 03 06 30 EB 90 51 FC 71 41 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/070-nightlight-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/071-nightlight-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/072-nightlight-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons group_a 300 unknown": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "52"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "27 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 52 0F 71 27 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/073-group_a-300ms-01.jsonl"
+  ]
+ },
+ "all-buttons group_a 300 a": {
+  "trials": 4,
+  "frames_min": 24,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 176,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0",
+   "A1"
+  ],
+  "counters": [
+   "53",
+   "54",
+   "55",
+   "56"
+  ],
+  "checksum_ok": 4,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "40 ??",
+   "7F ??",
+   "18 ??",
+   "77 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A0 53 0F 71 40 ??",
+   "80 03 80 03 06 31 EB A1 54 11 71 7F ??",
+   "80 03 80 03 06 31 EB A0 55 11 71 18 ??",
+   "80 03 80 03 06 31 EB A1 56 13 71 77 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/074-group_a-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/075-group_a-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/076-group_a-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/077-group_a-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons group_a 2000 a": {
+  "trials": 3,
+  "frames_min": 162,
+  "frames_max": 164,
+  "onset_ms": 1390,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "57",
+   "58",
+   "59"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "08 ??",
+   "C7 ??",
+   "C3 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A8 57 1B 71 08 ??",
+   "80 03 80 03 06 31 EB A8 58 1C 71 C7 ??",
+   "80 03 80 03 06 31 EB A8 59 1D 71 C3 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/078-group_a-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/079-group_a-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/080-group_a-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons group_b 300 a": {
+  "trials": 1,
+  "frames_min": 24,
+  "frames_max": 24,
+  "onset_ms": 383,
+  "end_after_release_ms": 174,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "5A"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "01 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A1 5A 18 71 01 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/081-group_b-300ms-01.jsonl"
+  ]
+ },
+ "all-buttons group_b 300 b": {
+  "trials": 4,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0",
+   "A1"
+  ],
+  "counters": [
+   "5B",
+   "5C",
+   "5D",
+   "5E"
+  ],
+  "checksum_ok": 4,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "66 ??",
+   "68 ??",
+   "0F ??",
+   "00 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A0 5B 18 71 66 ??",
+   "80 03 80 03 06 32 EB A1 5C 1A 71 68 ??",
+   "80 03 80 03 06 32 EB A0 5D 1A 71 0F ??",
+   "80 03 80 03 06 32 EB A1 5E 1C 71 00 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/082-group_b-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/083-group_b-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/084-group_b-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/085-group_b-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons group_b 2000 b": {
+  "trials": 3,
+  "frames_min": 163,
+  "frames_max": 169,
+  "onset_ms": 1371,
+  "end_after_release_ms": 48,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "5F",
+   "60",
+   "61"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "DD ??",
+   "6C ??",
+   "D8 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A8 5F 24 71 DD ??",
+   "80 03 80 03 06 32 EB A8 60 25 71 6C ??",
+   "80 03 80 03 06 32 EB A8 61 26 71 D8 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/086-group_b-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/087-group_b-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/088-group_b-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons group_c 300 b": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "62"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "FC ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A1 62 21 71 FC ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/089-group_c-300ms-01.jsonl"
+  ]
+ },
+ "all-buttons group_c 300 c": {
+  "trials": 4,
+  "frames_min": 24,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0",
+   "A1"
+  ],
+  "counters": [
+   "63",
+   "64",
+   "65",
+   "66"
+  ],
+  "checksum_ok": 4,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "9B ??",
+   "95 ??",
+   "F2 ??",
+   "FD ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A0 63 21 71 9B ??",
+   "80 03 80 03 06 33 EB A1 64 23 71 95 ??",
+   "80 03 80 03 06 33 EB A0 65 23 71 F2 ??",
+   "80 03 80 03 06 33 EB A1 66 25 71 FD ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/090-group_c-300ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/091-group_c-300ms-03.jsonl",
+   "captures/2026-12-02/all-buttons/092-group_c-300ms-04.jsonl",
+   "captures/2026-12-02/all-buttons/093-group_c-300ms-05.jsonl"
+  ]
+ },
+ "all-buttons group_c 2000 c": {
+  "trials": 3,
+  "frames_min": 167,
+  "frames_max": 167,
+  "onset_ms": 1375,
+  "end_after_release_ms": 47,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "67",
+   "68",
+   "69"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "82 ??",
+   "2D ??",
+   "29 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A8 67 2D 71 82 ??",
+   "80 03 80 03 06 33 EB A8 68 2E 71 2D ??",
+   "80 03 80 03 06 33 EB A8 69 2F 71 29 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/094-group_c-2000ms-01.jsonl",
+   "captures/2026-12-02/all-buttons/095-group_c-2000ms-02.jsonl",
+   "captures/2026-12-02/all-buttons/096-group_c-2000ms-03.jsonl"
+  ]
+ },
+ "all-buttons group_a 300 c": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0"
+  ],
+  "counters": [
+   "6A"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "DB ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A0 6A 26 71 DB ??"
+  ],
+  "files": [
+   "captures/2026-12-02/all-buttons/097-group_a-300ms-06.jsonl"
+  ]
+ },
+ "group group_a 300 a": {
+  "trials": 1,
+  "frames_min": 23,
+  "frames_max": 23,
+  "onset_ms": 388,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "6B"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "AC ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 6B 28 71 AC ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/001-group_a-300ms-01.jsonl"
+  ]
+ },
+ "group on 300 a": {
+  "trials": 3,
+  "frames_min": 24,
+  "frames_max": 25,
+  "onset_ms": 380,
+  "end_after_release_ms": 176,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "6C",
+   "6D",
+   "6E"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "1E ??",
+   "AA ??",
+   "16 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 6C 31 71 1E ??",
+   "80 03 80 03 06 30 EB AA 6D 32 71 AA ??",
+   "80 03 80 03 06 30 EB AA 6E 33 71 16 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/002-on-300ms-01.jsonl",
+   "captures/2026-12-02/group/003-on-300ms-02.jsonl",
+   "captures/2026-12-02/group/004-on-300ms-03.jsonl"
+  ]
+ },
+ "group off 300 a": {
+  "trials": 3,
+  "frames_min": 53,
+  "frames_max": 55,
+  "onset_ms": 135,
+  "end_after_release_ms": 47,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "6F",
+   "70",
+   "71"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "A1 ??",
+   "9B ??",
+   "9F ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 6F 35 71 A1 ??",
+   "80 03 80 03 06 30 EB AB 70 36 71 9B ??",
+   "80 03 80 03 06 30 EB AB 71 37 71 9F ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/005-off-300ms-01.jsonl",
+   "captures/2026-12-02/group/006-off-300ms-02.jsonl",
+   "captures/2026-12-02/group/007-off-300ms-03.jsonl"
+  ]
+ },
+ "group group_b 300 a": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 380,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "72"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "0B ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A1 72 30 71 0B ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/008-group_b-300ms-01.jsonl"
+  ]
+ },
+ "group on 300 b": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 386,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "73",
+   "74",
+   "75"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "54 ??",
+   "89 ??",
+   "3D ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 73 38 71 54 ??",
+   "80 03 80 03 06 30 EB AA 74 39 71 89 ??",
+   "80 03 80 03 06 30 EB AA 75 3A 71 3D ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/009-on-300ms-04.jsonl",
+   "captures/2026-12-02/group/010-on-300ms-05.jsonl",
+   "captures/2026-12-02/group/011-on-300ms-06.jsonl"
+  ]
+ },
+ "group off 300 b": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 128,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "76",
+   "77",
+   "78"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "32 ??",
+   "36 ??",
+   "99 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 76 3C 71 32 ??",
+   "80 03 80 03 06 30 EB AB 77 3D 71 36 ??",
+   "80 03 80 03 06 30 EB AB 78 3E 71 99 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/012-off-300ms-04.jsonl",
+   "captures/2026-12-02/group/013-off-300ms-05.jsonl",
+   "captures/2026-12-02/group/014-off-300ms-06.jsonl"
+  ]
+ },
+ "group group_c 300 b": {
+  "trials": 1,
+  "frames_min": 23,
+  "frames_max": 23,
+  "onset_ms": 384,
+  "end_after_release_ms": 176,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "79"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "46 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A1 79 38 71 46 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/015-group_c-300ms-01.jsonl"
+  ]
+ },
+ "group on 300 c": {
+  "trials": 3,
+  "frames_min": 24,
+  "frames_max": 25,
+  "onset_ms": 380,
+  "end_after_release_ms": 177,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "7A",
+   "7B",
+   "7C"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "42 ??",
+   "92 ??",
+   "4F ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 7A 3F 71 42 ??",
+   "80 03 80 03 06 30 EB AA 7B 40 71 92 ??",
+   "80 03 80 03 06 30 EB AA 7C 41 71 4F ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/016-on-300ms-07.jsonl",
+   "captures/2026-12-02/group/017-on-300ms-08.jsonl",
+   "captures/2026-12-02/group/018-on-300ms-09.jsonl"
+  ]
+ },
+ "group off 300 c": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 55,
+  "onset_ms": 135,
+  "end_after_release_ms": 51,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "7D",
+   "7E",
+   "7F"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "98 ??",
+   "F4 ??",
+   "F0 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 7D 43 71 98 ??",
+   "80 03 80 03 06 30 EB AB 7E 44 71 F4 ??",
+   "80 03 80 03 06 30 EB AB 7F 45 71 F0 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/019-off-300ms-07.jsonl",
+   "captures/2026-12-02/group/020-off-300ms-08.jsonl",
+   "captures/2026-12-02/group/021-off-300ms-09.jsonl"
+  ]
+ },
+ "group group_a 300 c": {
+  "trials": 1,
+  "frames_min": 24,
+  "frames_max": 24,
+  "onset_ms": 382,
+  "end_after_release_ms": 172,
+  "peak_dbm": -30,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "80"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "82 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 80 3D 71 82 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group/022-group_a-300ms-02.jsonl"
+  ]
+ },
+ "group-after-pairing1 group_a 300 a": {
+  "trials": 1,
+  "frames_min": 23,
+  "frames_max": 23,
+  "onset_ms": 383,
+  "end_after_release_ms": 173,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "95"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "37 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 95 52 71 37 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/001-group_a-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing1 on 300 a": {
+  "trials": 3,
+  "frames_min": 24,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "96",
+   "97",
+   "98"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "75 ??",
+   "A1 ??",
+   "BE ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 96 5B 71 75 ??",
+   "80 03 80 03 06 30 EB AA 97 5C 71 A1 ??",
+   "80 03 80 03 06 30 EB AA 98 5D 71 BE ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/002-on-300ms-01.jsonl",
+   "captures/2026-12-02/group-after-pairing1/003-on-300ms-02.jsonl",
+   "captures/2026-12-02/group-after-pairing1/004-on-300ms-03.jsonl"
+  ]
+ },
+ "group-after-pairing1 off 300 a": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 54,
+  "onset_ms": 133,
+  "end_after_release_ms": 49,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "99",
+   "9A",
+   "9B"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "69 ??",
+   "67 ??",
+   "63 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB 99 5F 71 69 ??",
+   "80 03 80 03 06 30 EB AB 9A 60 71 67 ??",
+   "80 03 80 03 06 30 EB AB 9B 61 71 63 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/005-off-300ms-01.jsonl",
+   "captures/2026-12-02/group-after-pairing1/006-off-300ms-02.jsonl",
+   "captures/2026-12-02/group-after-pairing1/007-off-300ms-03.jsonl"
+  ]
+ },
+ "group-after-pairing1 group_b 300 a": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "9C"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "94 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A1 9C 5A 71 94 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/008-group_b-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing1 on 300 b": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 383,
+  "end_after_release_ms": 175,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "9D",
+   "9E",
+   "9F"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "69 ??",
+   "D5 ??",
+   "01 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 9D 62 71 69 ??",
+   "80 03 80 03 06 30 EB AA 9E 63 71 D5 ??",
+   "80 03 80 03 06 30 EB AA 9F 64 71 01 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/009-on-300ms-04.jsonl",
+   "captures/2026-12-02/group-after-pairing1/010-on-300ms-05.jsonl",
+   "captures/2026-12-02/group-after-pairing1/011-on-300ms-06.jsonl"
+  ]
+ },
+ "group-after-pairing1 off 300 b": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 134,
+  "end_after_release_ms": 47,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "A0",
+   "A1",
+   "A2"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "63 ??",
+   "67 ??",
+   "CB ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB A0 66 71 63 ??",
+   "80 03 80 03 06 30 EB AB A1 67 71 67 ??",
+   "80 03 80 03 06 30 EB AB A2 68 71 CB ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/012-off-300ms-04.jsonl",
+   "captures/2026-12-02/group-after-pairing1/013-off-300ms-05.jsonl",
+   "captures/2026-12-02/group-after-pairing1/014-off-300ms-06.jsonl"
+  ]
+ },
+ "group-after-pairing1 group_c 300 b": {
+  "trials": 1,
+  "frames_min": 23,
+  "frames_max": 23,
+  "onset_ms": 386,
+  "end_after_release_ms": 172,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "A3"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "B4 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A1 A3 62 71 B4 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/015-group_c-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing1 on 300 c": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 174,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "A4",
+   "A5",
+   "A6"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "71 ??",
+   "C5 ??",
+   "?? ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA A4 69 71 71 ??",
+   "80 03 80 03 06 30 EB AA A5 6A 71 C5 ??",
+   "80 03 80 03 06 30 EB AA A6 6B 71 ?? ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/016-on-300ms-07.jsonl",
+   "captures/2026-12-02/group-after-pairing1/017-on-300ms-08.jsonl",
+   "captures/2026-12-02/group-after-pairing1/018-on-300ms-09.jsonl"
+  ]
+ },
+ "group-after-pairing1 off 300 c": {
+  "trials": 3,
+  "frames_min": 53,
+  "frames_max": 55,
+  "onset_ms": 130,
+  "end_after_release_ms": 46,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "A7",
+   "A8",
+   "A9"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "CE ??",
+   "61 ??",
+   "65 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB A7 6D 71 CE ??",
+   "80 03 80 03 06 30 EB AB A8 6E 71 61 ??",
+   "80 03 80 03 06 30 EB AB A9 6F 71 65 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/019-off-300ms-07.jsonl",
+   "captures/2026-12-02/group-after-pairing1/020-off-300ms-08.jsonl",
+   "captures/2026-12-02/group-after-pairing1/021-off-300ms-09.jsonl"
+  ]
+ },
+ "group-after-pairing1 group_a 300 c": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "AA"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "44 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 AA 67 71 44 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing1/022-group_a-300ms-02.jsonl"
+  ]
+ },
+ "group-after-pairing2 group_a 300 a": {
+  "trials": 1,
+  "frames_min": 24,
+  "frames_max": 24,
+  "onset_ms": 383,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "B3"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "56 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 B3 70 71 56 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/001-group_a-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing2 on 300 a": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 380,
+  "end_after_release_ms": 178,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "75 ??",
+   "C1 ??",
+   "7D ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA B4 79 71 75 ??",
+   "80 03 80 03 06 30 EB AA B5 7A 71 C1 ??",
+   "80 03 80 03 06 30 EB AA B6 7B 71 7D ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/002-on-300ms-01.jsonl",
+   "captures/2026-12-02/group-after-pairing2/003-on-300ms-02.jsonl",
+   "captures/2026-12-02/group-after-pairing2/004-on-300ms-03.jsonl"
+  ]
+ },
+ "group-after-pairing2 off 300 a": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 56,
+  "onset_ms": 128,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "B7",
+   "B8",
+   "B9"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "CA ??",
+   "65 ??",
+   "61 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB B7 7D 71 CA ??",
+   "80 03 80 03 06 30 EB AB B8 7E 71 65 ??",
+   "80 03 80 03 06 30 EB AB B9 7F 71 61 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/005-off-300ms-01.jsonl",
+   "captures/2026-12-02/group-after-pairing2/006-off-300ms-02.jsonl",
+   "captures/2026-12-02/group-after-pairing2/007-off-300ms-03.jsonl"
+  ]
+ },
+ "group-after-pairing2 group_b 300 a": {
+  "trials": 1,
+  "frames_min": 24,
+  "frames_max": 24,
+  "onset_ms": 382,
+  "end_after_release_ms": 175,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "BA"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "F5 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A1 BA 78 71 F5 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/008-group_b-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing2 on 300 b": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 176,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "BB",
+   "BC",
+   "BD"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "A2 ??",
+   "7F ??",
+   "CB ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA BB 80 71 A2 ??",
+   "80 03 80 03 06 30 EB AA BC 81 71 7F ??",
+   "80 03 80 03 06 30 EB AA BD 82 71 CB ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/009-on-300ms-04.jsonl",
+   "captures/2026-12-02/group-after-pairing2/010-on-300ms-05.jsonl",
+   "captures/2026-12-02/group-after-pairing2/011-on-300ms-06.jsonl"
+  ]
+ },
+ "group-after-pairing2 off 300 b": {
+  "trials": 3,
+  "frames_min": 53,
+  "frames_max": 56,
+  "onset_ms": 129,
+  "end_after_release_ms": 49,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "BE",
+   "BF",
+   "C0"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "C4 ??",
+   "C0 ??",
+   "B7 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB BE 84 71 C4 ??",
+   "80 03 80 03 06 30 EB AB BF 85 71 C0 ??",
+   "80 03 80 03 06 30 EB AB C0 86 71 B7 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/012-off-300ms-04.jsonl",
+   "captures/2026-12-02/group-after-pairing2/013-off-300ms-05.jsonl",
+   "captures/2026-12-02/group-after-pairing2/014-off-300ms-06.jsonl"
+  ]
+ },
+ "group-after-pairing2 group_c 300 b": {
+  "trials": 1,
+  "frames_min": 24,
+  "frames_max": 24,
+  "onset_ms": 383,
+  "end_after_release_ms": 173,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "C1"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "68 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A1 C1 80 71 68 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/015-group_c-300ms-01.jsonl"
+  ]
+ },
+ "group-after-pairing2 on 300 c": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 379,
+  "end_after_release_ms": 176,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "C2",
+   "C3",
+   "C4"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "6C ??",
+   "78 ??",
+   "A5 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA C2 87 71 6C ??",
+   "80 03 80 03 06 30 EB AA C3 88 71 78 ??",
+   "80 03 80 03 06 30 EB AA C4 89 71 A5 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/016-on-300ms-07.jsonl",
+   "captures/2026-12-02/group-after-pairing2/017-on-300ms-08.jsonl",
+   "captures/2026-12-02/group-after-pairing2/018-on-300ms-09.jsonl"
+  ]
+ },
+ "group-after-pairing2 off 300 c": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 55,
+  "onset_ms": 130,
+  "end_after_release_ms": 48,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AB"
+  ],
+  "counters": [
+   "C5",
+   "C6",
+   "C7"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "72 ??",
+   "1E ??",
+   "1A ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AB C5 8B 71 72 ??",
+   "80 03 80 03 06 30 EB AB C6 8C 71 1E ??",
+   "80 03 80 03 06 30 EB AB C7 8D 71 1A ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/019-off-300ms-07.jsonl",
+   "captures/2026-12-02/group-after-pairing2/020-off-300ms-08.jsonl",
+   "captures/2026-12-02/group-after-pairing2/021-off-300ms-09.jsonl"
+  ]
+ },
+ "group-after-pairing2 group_a 300 c": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 175,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A1"
+  ],
+  "counters": [
+   "C8"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "98 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A1 C8 85 71 98 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/group-after-pairing2/022-group_a-300ms-02.jsonl"
+  ]
+ },
+ "long-holds brightness_up 5000 a": {
+  "trials": 3,
+  "frames_min": 1211,
+  "frames_max": 1213,
+  "onset_ms": 132,
+  "end_after_release_ms": 50,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A6"
+  ],
+  "counters": [
+   "81",
+   "82",
+   "83"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "AB ??",
+   "C7 ??",
+   "C3 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A6 81 43 71 AB ??",
+   "80 03 80 03 06 31 EB A6 82 44 71 C7 ??",
+   "80 03 80 03 06 31 EB A6 83 45 71 C3 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/long-holds/001-brightness_up-5000ms-01.jsonl",
+   "captures/2026-12-02/long-holds/002-brightness_up-5000ms-02.jsonl",
+   "captures/2026-12-02/long-holds/003-brightness_up-5000ms-03.jsonl"
+  ]
+ },
+ "long-holds brightness_down 5000 a": {
+  "trials": 3,
+  "frames_min": 1211,
+  "frames_max": 1213,
+  "onset_ms": 129,
+  "end_after_release_ms": 49,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A7"
+  ],
+  "counters": [
+   "84",
+   "85",
+   "86"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "CD ??",
+   "D9 ??",
+   "65 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A7 84 47 71 CD ??",
+   "80 03 80 03 06 31 EB A7 85 48 71 D9 ??",
+   "80 03 80 03 06 31 EB A7 86 49 71 65 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/long-holds/004-brightness_down-5000ms-01.jsonl",
+   "captures/2026-12-02/long-holds/005-brightness_down-5000ms-02.jsonl",
+   "captures/2026-12-02/long-holds/006-brightness_down-5000ms-03.jsonl"
+  ]
+ },
+ "long-holds temp_up 5000 a": {
+  "trials": 3,
+  "frames_min": 1210,
+  "frames_max": 1213,
+  "onset_ms": 133,
+  "end_after_release_ms": 46,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A4"
+  ],
+  "counters": [
+   "87",
+   "88",
+   "89"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "64 ??",
+   "6B ??",
+   "6F ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A4 87 47 71 64 ??",
+   "80 03 80 03 06 31 EB A4 88 48 71 6B ??",
+   "80 03 80 03 06 31 EB A4 89 49 71 6F ??"
+  ],
+  "files": [
+   "captures/2026-12-02/long-holds/007-temp_up-5000ms-01.jsonl",
+   "captures/2026-12-02/long-holds/008-temp_up-5000ms-02.jsonl",
+   "captures/2026-12-02/long-holds/009-temp_up-5000ms-03.jsonl"
+  ]
+ },
+ "long-holds temp_down 5000 a": {
+  "trials": 3,
+  "frames_min": 1211,
+  "frames_max": 1212,
+  "onset_ms": 132,
+  "end_after_release_ms": 48,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A3"
+  ],
+  "counters": [
+   "8A",
+   "8B",
+   "8C"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "2A ??",
+   "9E ??",
+   "43 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A3 8A 49 71 2A ??",
+   "80 03 80 03 06 31 EB A3 8B 4A 71 9E ??",
+   "80 03 80 03 06 31 EB A3 8C 4B 71 43 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/long-holds/010-temp_down-5000ms-01.jsonl",
+   "captures/2026-12-02/long-holds/011-temp_down-5000ms-02.jsonl",
+   "captures/2026-12-02/long-holds/012-temp_down-5000ms-03.jsonl"
+  ]
+ },
+ "pairing-holds confirm 5000 a": {
+  "trials": 3,
+  "frames_min": 902,
+  "frames_max": 906,
+  "onset_ms": 1380,
+  "end_after_release_ms": 49,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "B5"
+  ],
+  "counters": [
+   "8D",
+   "8E",
+   "8F"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "8D ??",
+   "31 ??",
+   "87 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB B5 8D 5E 71 8D ??",
+   "80 03 80 03 06 31 EB B5 8E 5F 71 31 ??",
+   "80 03 80 03 06 31 EB B5 8F 60 71 87 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/001-confirm-5000ms-01.jsonl",
+   "captures/2026-12-02/pairing-holds/002-confirm-5000ms-02.jsonl",
+   "captures/2026-12-02/pairing-holds/003-confirm-5000ms-03.jsonl"
+  ]
+ },
+ "pairing-holds group_a 15000 a": {
+  "trials": 1,
+  "frames_min": 3365,
+  "frames_max": 3365,
+  "onset_ms": 1385,
+  "end_after_release_ms": 49,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "90"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "39 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A8 90 54 71 39 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/004-group_a-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds group_b 15000 a": {
+  "trials": 1,
+  "frames_min": 3366,
+  "frames_max": 3366,
+  "onset_ms": 1383,
+  "end_after_release_ms": 49,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "91"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "28 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A8 91 56 71 28 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/005-group_b-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds group_c 15000 b": {
+  "trials": 1,
+  "frames_min": 3366,
+  "frames_max": 3366,
+  "onset_ms": 1379,
+  "end_after_release_ms": 47,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "92"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "77 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A8 92 58 71 77 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/006-group_c-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds on 15000 c": {
+  "trials": 1,
+  "frames_min": 3368,
+  "frames_max": 3368,
+  "onset_ms": 1376,
+  "end_after_release_ms": 45,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AC"
+  ],
+  "counters": [
+   "93"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "8A ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AC 93 5A 71 8A ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/007-on-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds group_a 300 c": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 174,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0"
+  ],
+  "counters": [
+   "94"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "E0 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A0 94 50 71 E0 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds/008-group_a-300ms-01.jsonl"
+  ]
+ },
+ "pairing-holds-run2 confirm 5000 a": {
+  "trials": 3,
+  "frames_min": 900,
+  "frames_max": 905,
+  "onset_ms": 1389,
+  "end_after_release_ms": 50,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "B5"
+  ],
+  "counters": [
+   "AB",
+   "AC",
+   "AD"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "EC ??",
+   "31 ??",
+   "85 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB B5 AB 7C 71 EC ??",
+   "80 03 80 03 06 31 EB B5 AC 7D 71 31 ??",
+   "80 03 80 03 06 31 EB B5 AD 7E 71 85 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/001-confirm-5000ms-01.jsonl",
+   "captures/2026-12-02/pairing-holds-run2/002-confirm-5000ms-02.jsonl",
+   "captures/2026-12-02/pairing-holds-run2/003-confirm-5000ms-03.jsonl"
+  ]
+ },
+ "pairing-holds-run2 group_a 15000 a": {
+  "trials": 1,
+  "frames_min": 3369,
+  "frames_max": 3369,
+  "onset_ms": 1371,
+  "end_after_release_ms": 52,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "AE"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "6F ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A8 AE 72 71 6F ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/004-group_a-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds-run2 group_b 15000 a": {
+  "trials": 1,
+  "frames_min": 3370,
+  "frames_max": 3370,
+  "onset_ms": 1369,
+  "end_after_release_ms": 47,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "32"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "AF"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "1E ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 32 EB A8 AF 74 71 1E ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/005-group_b-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds-run2 group_c 15000 b": {
+  "trials": 1,
+  "frames_min": 3372,
+  "frames_max": 3372,
+  "onset_ms": 1362,
+  "end_after_release_ms": 47,
+  "peak_dbm": -25,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "33"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A8"
+  ],
+  "counters": [
+   "B0"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "D7 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 33 EB A8 B0 76 71 D7 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/006-group_c-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds-run2 on 15000 c": {
+  "trials": 1,
+  "frames_min": 3365,
+  "frames_max": 3365,
+  "onset_ms": 1389,
+  "end_after_release_ms": 45,
+  "peak_dbm": -26,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AC"
+  ],
+  "counters": [
+   "B1"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "8A ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AC B1 78 71 8A ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/007-on-15000ms-01.jsonl"
+  ]
+ },
+ "pairing-holds-run2 group_a 300 c": {
+  "trials": 1,
+  "frames_min": 25,
+  "frames_max": 25,
+  "onset_ms": 382,
+  "end_after_release_ms": 177,
+  "peak_dbm": -28,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "31"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "A0"
+  ],
+  "counters": [
+   "B2"
+  ],
+  "checksum_ok": 1,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "B0 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 31 EB A0 B2 6E 71 B0 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pairing-holds-run2/008-group_a-300ms-01.jsonl"
+  ]
+ },
+ "pilot on 300 unknown": {
+  "trials": 3,
+  "frames_min": 23,
+  "frames_max": 25,
+  "onset_ms": 381,
+  "end_after_release_ms": 177,
+  "peak_dbm": -27,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "AA"
+  ],
+  "counters": [
+   "04",
+   "05",
+   "06"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "?? ??",
+   "ED ??",
+   "51 ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB AA 04 C9 71 ?? ??",
+   "80 03 80 03 06 30 EB AA 05 CA 71 ED ??",
+   "80 03 80 03 06 30 EB AA 06 CB 71 51 ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pilot/001-on-300ms-01.jsonl",
+   "captures/2026-12-02/pilot/002-on-300ms-02.jsonl",
+   "captures/2026-12-02/pilot/003-on-300ms-03.jsonl"
+  ]
+ },
+ "pilot cycle 300 unknown": {
+  "trials": 3,
+  "frames_min": 54,
+  "frames_max": 55,
+  "onset_ms": 131,
+  "end_after_release_ms": 52,
+  "peak_dbm": -29,
+  "header": [
+   "80 03 80 03 06"
+  ],
+  "group_byte": [
+   "30"
+  ],
+  "type_byte": [
+   "EB"
+  ],
+  "command": [
+   "92",
+   "93",
+   "94"
+  ],
+  "counters": [
+   "07",
+   "08",
+   "09"
+  ],
+  "checksum_ok": 3,
+  "crc_ok": 0,
+  "byte10": [
+   "71"
+  ],
+  "tails": [
+   "AB ??",
+   "67 ??",
+   "8A ??"
+  ],
+  "changed_within_press": 0,
+  "packets": [
+   "80 03 80 03 06 30 EB 92 07 B4 71 AB ??",
+   "80 03 80 03 06 30 EB 93 08 B6 71 67 ??",
+   "80 03 80 03 06 30 EB 94 09 B8 71 8A ??"
+  ],
+  "files": [
+   "captures/2026-12-02/pilot/004-cycle-300ms-01.jsonl",
+   "captures/2026-12-02/pilot/005-cycle-300ms-02.jsonl",
+   "captures/2026-12-02/pilot/006-cycle-300ms-03.jsonl"
+  ]
+ }
+}

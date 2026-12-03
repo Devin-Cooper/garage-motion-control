@@ -1,0 +1,14 @@
+#pragma once
+#include "WVariant.h"
+
+#define VARIANT_MCK 64000000ul
+#define USE_LFRC
+#define PINS_COUNT 8
+#define NUM_DIGITAL_PINS PINS_COUNT
+#define NUM_ANALOG_INPUTS 0
+#define NUM_ANALOG_OUTPUTS 0
+#define ADC_RESOLUTION 14
+#define PIN_SERIAL1_RX 0
+#define PIN_SERIAL1_TX 5
+#define GARAGE_PROMICRO_VARIANT 1
+#define LED_STATE_ON 1
